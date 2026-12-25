@@ -1,0 +1,5 @@
+task,stations,sampling_seconds,train_windows,valid_windows,test_windows,input_output_span_minutes,valid_test_targets
+D6_30s,745,30,2015,672,672,6.0,4431476
+D6_60s,745,60,1007,336,336,12.0,2178208
+D10_30s,1453,30,2015,672,672,6.0,8762001
+D10_60s,1453,60,1007,336,336,12.0,4250571

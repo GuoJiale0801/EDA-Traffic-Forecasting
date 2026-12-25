@@ -1,0 +1,3 @@
+# Keep all evidence and source bytes intact across platforms.
+* -text
+*.py diff=python

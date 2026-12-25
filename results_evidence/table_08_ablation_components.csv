@@ -1,0 +1,7 @@
+arm,eda_enabled,prior,learned_delta,parameterization,lag_max,lag_temperature
+E0,False,,False,,,
+E1,True,hop,True,edge,3,1
+E2,True,zero,True,edge,3,1
+E3,True,hop,False,edge,3,1
+E4,True,zero,False,edge,3,1
+E5,True,hop,True,hop_shared,3,1

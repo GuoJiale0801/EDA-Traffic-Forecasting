@@ -1,0 +1,3 @@
+graph,nodes,undirected_components,largest_component,component_sizes,source_sha256
+PeMS04 formal archived hops,307,12,237,237 32 9 9 4 3 3 2 2 2 2 2,d8bcd943c5d015ddec591fca1a4c1856185e0df9b4684a70010783cc47df9844
+PeMS08 archived ASTGCN reference edges,170,1,170,170,859d68e7583ed4e6016588eaaca494d3ece286dae361614c5c1833017f87eaa7

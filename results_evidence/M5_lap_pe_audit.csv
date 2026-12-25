@@ -1,0 +1,3 @@
+district,components,isolates,normalized_laplacian_nullity,lap_pe_columns,max_laplacian_residual_2norm
+D6,101,43,58,8,1.71472387205211e-15
+D10,242,137,105,8,1.379824381949313e-15

@@ -1,0 +1,194 @@
+{
+  "D6_30s": {
+    "nodes": 745,
+    "sampling_seconds": 30,
+    "history_steps": 12,
+    "forecast_steps": 12,
+    "stride": 12,
+    "split_proportions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "splits": {
+      "train": {
+        "count": 12280502,
+        "observed_zeros": 1477372,
+        "mask_sha256": "b46b4f25847983b92dcae8cc18ab14898ad1beea7ee504050b57311e5382a81a",
+        "truth_sha256": "30288cd4dfe6585c18224e7bd7df933331b6da0c75de02f4256f4daca72368b7"
+      },
+      "valid": {
+        "count": 4633850,
+        "observed_zeros": 543000,
+        "mask_sha256": "111fc864d84d3de48932cc8dd05b62cfc87d24ec90c0cf37719c5ef61ac0d4f1",
+        "truth_sha256": "8d5fbe630a0d9e1180103e69348e510bc5dc59b815266e805e3968634e2dfb89"
+      },
+      "test": {
+        "count": 4431476,
+        "observed_zeros": 464518,
+        "mask_sha256": "ef5c315e3f011715a467f43c14a5d54029bfdf25945e538a4b9ffb8aaa187d25",
+        "truth_sha256": "82c14c202baf0a0d1864dad6c9fd459057b8161032f8ae4c95f54126c44ab3d1"
+      }
+    },
+    "scaler": {
+      "train_mean": 10.813514190529144,
+      "train_std": 13.069708796673256,
+      "train_observed_count": 12287632
+    },
+    "station_axis_sha256": "f4f72a2d353376e0da456325bfb9e4b62744bffc989833d5bcfe4ab0a66acf11",
+    "frozen_arrays_sha256": {
+      "observation_mask.npy": "bb40613826edd8bdaaf9eab5faa9eb1f80cb643b1c6f9844f604506e311e9b35",
+      "station_flow_30s.npy": "d480423501d3a4fd87767ce6a1ce5c6b1828bd3d433f25cb657346136971572d",
+      "adj_mx.npy": "595795afef5fc0beb296b6a91ce4d746bcff6378144a40f382b08ffa7e3ce318",
+      "dtw_matrix.npy": "c683b2230ad4a388dc66565f41565aa70ea86729b23fe72d5ae76653e45e8e14",
+      "lap_mx.npy": "f8b688d1ee1fbdf3d295eeaecf7dd20902c5e865a959e887f127d7672248de8e",
+      "pattern_keys.npy": "61acdc46f3861360081c1983c7989ead59050f81f2d9872350dddda80dd90c6e",
+      "sd_mx.npy": "d58fc29f2dca229caf48719b7906ed798050edbe5fc6c472f5bd0235696d1f38",
+      "sh_mx.npy": "eabba685414b48461c30cc6111d6631c7b95d5fdd604aa5ac681ed61d2a6f9a7"
+    }
+  },
+  "D6_60s": {
+    "nodes": 745,
+    "sampling_seconds": 60,
+    "history_steps": 12,
+    "forecast_steps": 12,
+    "stride": 12,
+    "split_proportions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "splits": {
+      "train": {
+        "count": 5785077,
+        "observed_zeros": 427870,
+        "mask_sha256": "c0f2033ba91526d443a4a9f949f95464db2077fa576eb188d6cf6e712c01a931",
+        "truth_sha256": "5b10c09132866c0bace891f1a6cc10bdbe943ca0a0f3c8ea88c45a7af4275f83"
+      },
+      "valid": {
+        "count": 2299929,
+        "observed_zeros": 170182,
+        "mask_sha256": "3511381c665a9551d8a410b57d0accf3af653d11dc95204ea27ed6c1062970e6",
+        "truth_sha256": "90e6d4b41b7e6ce1f5dd8ebd15f8ec316be12e024c480b4861f0f7773da903b6"
+      },
+      "test": {
+        "count": 2178208,
+        "observed_zeros": 149291,
+        "mask_sha256": "3d1b26f5b8a2c732c8aaa1de201f88650fa07d81146496d82e4b47ad80956cf5",
+        "truth_sha256": "d8b9db2528d1d6c0d7b9c6fe23ac74c266939a01b6943c322504f4dea641dff0"
+      }
+    },
+    "scaler": {
+      "train_mean": 21.651199837573518,
+      "train_std": 25.448957963784128,
+      "train_observed_count": 5792159
+    },
+    "station_axis_sha256": "f4f72a2d353376e0da456325bfb9e4b62744bffc989833d5bcfe4ab0a66acf11",
+    "frozen_arrays_sha256": {
+      "observation_mask.npy": "9d4e6f3c516ad58cb851fa702f1c989607735c3961cbc84421bc3d6290e981f4",
+      "station_flow_60s.npy": "e1c5bc6002aca95790efb33b420a92f10f534df5fd037c1028835de99f731373",
+      "dtw_matrix.npy": "ed6e20f7ce54dd8a80dafef6442b478262f96102fe0ef9d34d48eb501614c435",
+      "pattern_keys.npy": "83823d443da343297b667df3fb2cc29bf259d55f3f867b5da8388d071272d2b9",
+      "adj_mx.npy": "595795afef5fc0beb296b6a91ce4d746bcff6378144a40f382b08ffa7e3ce318",
+      "lap_mx.npy": "f8b688d1ee1fbdf3d295eeaecf7dd20902c5e865a959e887f127d7672248de8e",
+      "sd_mx.npy": "d58fc29f2dca229caf48719b7906ed798050edbe5fc6c472f5bd0235696d1f38",
+      "sh_mx.npy": "eabba685414b48461c30cc6111d6631c7b95d5fdd604aa5ac681ed61d2a6f9a7"
+    }
+  },
+  "D10_30s": {
+    "nodes": 1453,
+    "sampling_seconds": 30,
+    "history_steps": 12,
+    "forecast_steps": 12,
+    "stride": 12,
+    "split_proportions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "splits": {
+      "train": {
+        "count": 26422018,
+        "observed_zeros": 8042267,
+        "mask_sha256": "9c47ddd4bbb32f2da33ccf96d4450d865d0ffac9f7893cf601879e966888e195",
+        "truth_sha256": "3297b59b9c962d98834c1c62cea166e83468fd8b61615eace9c9796a98efae09"
+      },
+      "valid": {
+        "count": 8803452,
+        "observed_zeros": 2712475,
+        "mask_sha256": "b0156921aff8ecbd58c311752a45808f98406e81e4eda826409ae19c433b5b59",
+        "truth_sha256": "03a6eabb2152f13cf4e2534a5cc6381438bdd1a1320646770ef055829ba04687"
+      },
+      "test": {
+        "count": 8762001,
+        "observed_zeros": 2444277,
+        "mask_sha256": "66fa866a55ceba0560827ca364377a80bccac1bbb1c0ff0ca5f84c7c555ebadd",
+        "truth_sha256": "f80f875c4a2fe49543b83d8b038ecdf706e6c3931cd933692bf381ca0af8d0c2"
+      }
+    },
+    "scaler": {
+      "train_mean": 7.824588497507045,
+      "train_std": 11.360864319207238,
+      "train_observed_count": 26434287
+    },
+    "station_axis_sha256": "40b6fa0313d61a914035552050b019777390e9a2bbe719769ea5455d718dfd3a",
+    "frozen_arrays_sha256": {
+      "adj_mx.npy": "8c1bfd575c7f53c9b3af3adf73701bf5ae185f735fe184e750c754069a7992c6",
+      "dtw_matrix.npy": "1d7e08ba83526cb5b9173a771ed8505c0b28f603be6ec502176a9b5b14767c64",
+      "lap_mx.npy": "9e266dbd9280910648b8f942915e91b9e4997539df50c2893a8a493d10e61097",
+      "pattern_keys.npy": "4d30a8cf4c77a8a337e12ac8e43028f459efc6ea14cbf4b525f240a343b81f02",
+      "sd_mx.npy": "e4e63b066fa6cdc07c86f727684b34c67858929bf2082fd2705b36984347b876",
+      "sh_mx.npy": "0a8926431578beb7b0917a5201fb25572260dbee7992385752873ee616bd85ad",
+      "observation_mask.npy": "8d3b65ce14dec22160ce844fe4773372248bef354f46ba411a45b7f984e742db",
+      "station_flow_30s.npy": "4cb55d1fbe2eb4274fa7eb7ceaa8be53247872d05d0924f7af77b6418e18c103"
+    }
+  },
+  "D10_60s": {
+    "nodes": 1453,
+    "sampling_seconds": 60,
+    "history_steps": 12,
+    "forecast_steps": 12,
+    "stride": 12,
+    "split_proportions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "splits": {
+      "train": {
+        "count": 12806506,
+        "observed_zeros": 2773138,
+        "mask_sha256": "eac433ae809928821b5937b446132e4a24fee9fe79e5ffb5b67f34a25aa4e34f",
+        "truth_sha256": "e626962244d3edea5b2895379d227edcd0339602ce080051beab5b08e201ad8c"
+      },
+      "valid": {
+        "count": 4280310,
+        "observed_zeros": 940642,
+        "mask_sha256": "962d8abd1cab386d9d68e80a7bccf0fb954677d6b286f431e9aeb0324ce651f0",
+        "truth_sha256": "a388395dc19c0e2bafb6a341a4dc2709a81659304cfb882af7ab03c4ab018f0c"
+      },
+      "test": {
+        "count": 4250571,
+        "observed_zeros": 820382,
+        "mask_sha256": "1e302bac12082ebc26f5a9706bc1a784ec832412dbcad1ab1d23aec33fc6bcf2",
+        "truth_sha256": "d6784d413ef3167ed7f31a6c95e8032677c6d4bcb5d45f27f0529c31f423d013"
+      }
+    },
+    "scaler": {
+      "train_mean": 15.622763448408106,
+      "train_std": 22.157129697929754,
+      "train_observed_count": 12818506
+    },
+    "station_axis_sha256": "40b6fa0313d61a914035552050b019777390e9a2bbe719769ea5455d718dfd3a",
+    "frozen_arrays_sha256": {
+      "station_flow_60s.npy": "b3e34bc3d6ca2ad2479fb4affb3a0acb7f8f8a15f6ab8f344db900efee0a3634",
+      "observation_mask.npy": "5f68064b057043c9713a97054d25887ce99c88e0c1dbd2584805ddffa1839592",
+      "adj_mx.npy": "8c1bfd575c7f53c9b3af3adf73701bf5ae185f735fe184e750c754069a7992c6",
+      "sd_mx.npy": "e4e63b066fa6cdc07c86f727684b34c67858929bf2082fd2705b36984347b876",
+      "sh_mx.npy": "0a8926431578beb7b0917a5201fb25572260dbee7992385752873ee616bd85ad",
+      "lap_mx.npy": "9e266dbd9280910648b8f942915e91b9e4997539df50c2893a8a493d10e61097",
+      "dtw_matrix.npy": "72416108c204af7d61a657cb3555fae389d99271a7b99c51bca9e3fd6fd7e618",
+      "pattern_keys.npy": "a11f30d771d4bcfa2aabb4d74606b9042243beae24fce27a9bc5261b22bdec97"
+    }
+  }
+}

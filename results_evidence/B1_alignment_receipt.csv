@@ -1,0 +1,3 @@
+district,common_origins,same_station_order,test_mask_exact,raw_truth_exact,target_count,thirty_second_input_span_min,sixty_second_input_span_min,thirty_second_training_windows,sixty_second_training_windows
+D6,336,True,True,True,1091044,6,12,2015,1007
+D10,336,True,True,True,2124486,6,12,2015,1007

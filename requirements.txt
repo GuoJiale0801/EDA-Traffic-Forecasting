@@ -1,0 +1,15 @@
+# Training target. Historical run environments and CPU checks are described in README.md.
+# Target runtime: Python 3.10 with the CUDA 12.1 PyTorch wheel.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.1.0+cu121
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.8.4
+tslearn==0.6.4
+scikit-learn==1.5.2
+numba==0.61.2
+llvmlite==0.44.0
+joblib==1.4.2
+# LibCity source revision 5a6391d41944e937f2c15e9be85ab7f40ac8b23e.
+# The required Graph WaveNet model and window interfaces are included as standalone modules.
+# An additional LibCity installation is unnecessary.

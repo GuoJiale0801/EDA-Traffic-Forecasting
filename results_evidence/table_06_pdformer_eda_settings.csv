@@ -1,0 +1,13 @@
+task,arm,seeds,batch_size,input_steps,forecast_steps,target_stride,max_epochs,early_stop_patience,eda_enabled,prior,learned_delta,parameterization,hidden,skip,layers,geo_heads,sem_heads,temporal_heads,hop_visibility_exclusive,semantic_neighbors,lag_max,lag_temperature,optimizer,lr,min_lr,weight_decay,lr_scheduler,warmup_epochs,warmup_initial_lr,gradient_clip,loss,huber_delta,selection,amp,input_missing_fill
+D6_30s,E0,"1,42,100",4,12,12,12,200,15,False,,False,,64,256,6,4,2,2,7,5,,,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_30s,E1,"1,42,100",4,12,12,12,200,15,True,hop,True,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_30s,E2,"1,42,100",4,12,12,12,200,15,True,zero,True,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_30s,E3,"1,42,100",4,12,12,12,200,15,True,hop,False,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_30s,E4,"1,42,100",4,12,12,12,200,15,True,zero,False,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_30s,E5,"1,42,100",4,12,12,12,200,15,True,hop,True,hop_shared,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_60s,E0,"1,42,100",4,12,12,12,200,50,False,,False,,64,256,6,4,2,2,7,5,,,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D6_60s,E1,"1,42,100",4,12,12,12,200,50,True,hop,True,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D10_30s,E0,"1,42,100",1,12,12,12,200,15,False,,False,,64,256,6,4,2,2,7,5,,,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D10_30s,E1,"1,42,100",1,12,12,12,200,15,True,hop,True,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D10_60s,E0,"1,42,100",1,12,12,12,200,15,False,,False,,64,256,6,4,2,2,7,5,,,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean
+D10_60s,E1,"1,42,100",1,12,12,12,200,15,True,hop,True,edge,64,256,6,4,2,2,7,5,3,1,AdamW,0.001,0.0001,0.05,cosine,5,1e-06,5,observed_only_huber,2,observed_validation_mae,bf16,training_mean

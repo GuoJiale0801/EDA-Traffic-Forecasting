@@ -1,0 +1,3 @@
+district,stations,undirected_edges,components,isolated_stations,largest_component,visible_ordered_pairs,visibility_pct
+D6,745,644,101,43,64,8203,1.4779514436286654
+D10,1453,1211,242,137,316,22013,1.0426727055445482
